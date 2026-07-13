@@ -11,3 +11,15 @@
 
 # Zed Editor
 .zed/
+
+# Runtime media and generated pipeline output
+input/
+output/
+.env
+*.mp4
+*.mkv
+*.mov
+*.webm
+
+# Locally built speech-to-text tools and model weights
+.tools/

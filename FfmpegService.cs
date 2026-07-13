@@ -11,7 +11,7 @@ public class FfmpegService
             StartInfo = new ProcessStartInfo
             {
                 FileName = "ffmpeg",
-                Arguments = arguments,
+                Arguments = $"-y {arguments}",
                 RedirectStandardError = true,
                 UseShellExecute = false,
             }
